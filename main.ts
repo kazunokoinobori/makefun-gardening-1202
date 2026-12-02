@@ -4,7 +4,9 @@
 // no library and no network request), and the program hands it in. It copies
 // game/ and screenshots/ from beside this file to /output and writes
 // /output/dossier.json, the summary the judge reads, with the vendored
-// make.fun library.
+// make.fun library. The game itself is Bloom Market: twenty beds, a seed-card
+// deck drawn fresh each dawn, weather that moves the market, aphids to squish
+// and ladybugs to hire, and a 500g goal by the end of Spring.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
